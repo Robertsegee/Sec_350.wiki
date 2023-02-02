@@ -1,3 +1,4 @@
+**Fw1 configurations**   
 set interfaces ethernet eth0 address '10.0.17.124/24'   
 set interfaces ethernet eth0 description 'SEC350-WAN'   
 set interfaces ethernet eth1 address '172.16.50.2/29'   
@@ -27,7 +28,9 @@ set service dns forwarding system
 set service ssh listen-address '0.0.0.0'   
 set system host-name 'fw1-robert'   
 set system name-server '10.0.17.2'   
-   
+
+***
+**Fw-mgmt configurations**
 set interfaces ethernet eth0 address '172.16.150.3/24'   
 set interfaces ethernet eth0 description 'SEC350-LAN'   
 set interfaces ethernet eth1 address '172.16.200.2/28'   
