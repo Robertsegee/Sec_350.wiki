@@ -30,7 +30,7 @@ set system host-name 'fw1-robert'
 set system name-server '10.0.17.2'   
 
 ***
-**Fw-mgmt configurations**
+**Fw-mgmt configurations**   
 set interfaces ethernet eth0 address '172.16.150.3/24'   
 set interfaces ethernet eth0 description 'SEC350-LAN'   
 set interfaces ethernet eth1 address '172.16.200.2/28'   
