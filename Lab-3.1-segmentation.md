@@ -1,3 +1,26 @@
+**WKS01**   
+IP Address:  172.16.150.50   
+Netmask:  255.255.255.0   
+Gateway:  172.16.150.2   
+DNS:  172.16.150.2   
+Set hostname as wks01-robert and add admin user robert   
+**Restart machine**   
+Test by running whoami, hostname, and pinging champlain.edu   
+You should also be able to navigate to your web01 page by going to your browser and going to http://[web01-ip]   
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
 **Fw1 configurations**   
 set interfaces ethernet eth0 address '10.0.17.124/24'   
 set interfaces ethernet eth0 description 'SEC350-WAN'   
