@@ -65,7 +65,33 @@ Gateway:  172.16.200.2
 DNS: 172.16.200.2   
 Hostname: wazuh-yourname   
 **NETPLAN**   
+Since this machine is debian we need to use netplan, below is a pastebin link with my config since github will mess up the indexing and spacing which is important   
+https://pastebin.com/H5Hyyf4r   
+netplan try   
+netplan apply
+_If it does not work then double check brackets around certain things and retry_   
+**Users**   
+Add new user with the adduser command instead of useradd command so that it can have a host directory   
 
+***
+**Syslog clean up**   
+We are going be cleaning up final parts of log01 so that it is perma gone   
+**web01**   
+delete the file /etc/rsyslog.d/sec350.conf   
+**fw1**   
+configure   
+delete system syslog host   
+commit    
+save    
+**Wazuh testing**   
+ssh from mgmt1 on lan to wazuh on mgmt   
+then ping google.com    
+then tracepath -m4 champlain.edu    
+**web01**   
+From web01 ping wazuh and if successful you will know everything is working correctly    
+
+***
+**Configurations**   
 
 
 
