@@ -5,5 +5,5 @@
 * web01 can ping wazuh   
 
 
-*** Setting Zones on FW1
+***
 Setting Zones on FW1
